@@ -1,0 +1,10 @@
+{
+  "model_type": "sklearn-pipeline",
+  "task": "text-classification",
+  "labels": {
+    "0": "clean",
+    "1": "injection"
+  },
+  "features": "tfidf",
+  "accuracy": 0.9400000000000001
+}
